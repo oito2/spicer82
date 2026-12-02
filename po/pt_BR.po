@@ -1,0 +1,76 @@
+# Brazilian Portuguese translation of Spicer82.
+# This file is distributed under the same license as the spicer82 package
+# (GPL-3.0-or-later).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: spicer82\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 16:43-0300\n"
+"PO-Revision-Date: 2026-12-02 16:43-0300\n"
+"Last-Translator: OITO2\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: app/spicer82/application.py:25
+msgid "Modes"
+msgstr "Modos"
+
+#: app/spicer82/application.py:26
+msgid "Theme"
+msgstr "Tema"
+
+#: app/spicer82/application.py:27
+msgid "Components"
+msgstr "Componentes"
+
+#: app/spicer82/application.py:28
+msgid "Backup"
+msgstr "Backup"
+
+#: app/spicer82/application.py:35
+#: app/data/com.oito2.Spicer82.Appearance.desktop.in:4
+msgid "Spicer82 Appearance"
+msgstr "Spicer82 Appearance"
+
+#: app/spicer82/application.py:87
+#, python-format
+msgid "Open a section: %s"
+msgstr "Abrir uma seção: %s"
+
+#: app/spicer82/application.py:91
+msgid "Show the version"
+msgstr "Mostrar a versão"
+
+#: app/spicer82/application.py:100
+#, python-format
+msgid "Unknown section: %s"
+msgstr "Seção desconhecida: %s"
+
+#: app/spicer82/pages/backup.py:11
+msgid "Backup: coming soon."
+msgstr "Backup: em breve."
+
+#: app/spicer82/pages/components.py:11
+msgid "Components: coming soon."
+msgstr "Componentes: em breve."
+
+#: app/spicer82/pages/modes.py:11
+msgid "Modes: coming soon."
+msgstr "Modos: em breve."
+
+#: app/spicer82/pages/theme.py:11
+msgid "Theme: coming soon."
+msgstr "Tema: em breve."
+
+#: app/data/com.oito2.Spicer82.Appearance.desktop.in:5
+msgid "Change the desktop mode, theme and components of Cinnamon"
+msgstr "Mude o modo da área de trabalho, o tema e os componentes do Cinnamon"
+
+#: app/data/com.oito2.Spicer82.Appearance.desktop.in:10
+msgid "desktop;layout;panel;dock;menu;theme;appearance;"
+msgstr "área de trabalho;layout;painel;dock;menu;tema;aparência;"

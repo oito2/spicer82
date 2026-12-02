@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.oito2.Spicer82.Appearance</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Spicer82 Appearance</name>
+  <summary>Change the desktop mode, theme and components of Cinnamon</summary>
+  <description>
+    <p>
+      Spicer82 Appearance switches the Cinnamon desktop between ready-made modes
+      (Classic, Modern, Elegant and Side), applies the Spicer82 theme and manages
+      the Spicer82 applets and extensions, with a backup to restore the original desktop.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.oito2.Spicer82.Appearance.desktop</launchable>
+  <url type="homepage">https://github.com/oito2/spicer82</url>
+  <url type="bugtracker">https://github.com/oito2/spicer82/issues</url>
+  <developer id="com.oito2">
+    <name>OITO2</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <recommends>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </recommends>
+  <releases/>
+</component>

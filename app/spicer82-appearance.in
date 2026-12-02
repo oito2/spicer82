@@ -1,0 +1,10 @@
+#!/usr/bin/python3
+"""Launcher installed as spicer82-appearance (paths filled in at install time)."""
+
+import sys
+
+sys.path.insert(1, "@pythondir@")
+
+from spicer82.application import main  # noqa: E402
+
+sys.exit(main(localedir="@localedir@"))

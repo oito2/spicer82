@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Spicer82 Appearance
+Comment=Change the desktop mode, theme and components of Cinnamon
+Exec=spicer82-appearance
+Icon=preferences-desktop-theme
+Terminal=false
+Categories=Settings;DesktopSettings;GTK;
+Keywords=desktop;layout;panel;dock;menu;theme;appearance;
+OnlyShowIn=X-Cinnamon;
+StartupNotify=true

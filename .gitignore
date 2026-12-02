@@ -1,0 +1,25 @@
+# Build and install outputs
+/builddir/
+/tmp/
+*.mo
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Tooling for development (eslint)
+/node_modules/
+
+# Local, per-machine tool configuration
+/.sync82.json
+/.claude/
+/.codex/
+/.gemini/
+/.agents/mcp_config.json
+
+# AI agent rules and context files (kept locally, not versioned)
+/AGENTS.md
+/CLAUDE.md
+/GEMINI.md
+/.instructions/
+/.aiexclude
+/.geminiignore

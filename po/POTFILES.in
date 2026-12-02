@@ -1,0 +1,8 @@
+# Files with translatable strings, for meson's spicer82-pot target.
+# tools/makepot.sh (make pot) finds them on its own.
+app/data/com.oito2.Spicer82.Appearance.desktop.in
+app/spicer82/application.py
+app/spicer82/pages/backup.py
+app/spicer82/pages/components.py
+app/spicer82/pages/modes.py
+app/spicer82/pages/theme.py

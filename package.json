@@ -1,0 +1,14 @@
+{
+  "name": "spicer82-tooling",
+  "private": true,
+  "description": "Development tooling only (ESLint for the CJS spices and tests).",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}
