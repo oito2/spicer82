@@ -12,11 +12,11 @@ Para qualquer coisa além de uma correção pequena (um novo modo, um novo tipo 
 
 ## Ambiente
 
-O alvo é o **Cinnamon 6.8+**. O sistema de referência é o **Fedora 45 Cinnamon**, e as mudanças são testadas nas sessões X11 e Wayland. Uma máquina virtual com aceleração 3D funciona bem; tire um snapshot de uma instalação limpa antes de começar.
+O alvo é o **Cinnamon 6.8+**. O desenvolvimento do dia a dia é no **Linux Mint 27**, e cada versão também é testada no **Fedora 45 Cinnamon** antes de ser fechada, nas sessões X11 e Wayland. Se preferir não mexer no seu próprio desktop, uma máquina virtual com aceleração 3D funciona bem; tire um snapshot de uma instalação limpa antes de começar.
 
 Na máquina onde você edita e roda as verificações:
 
-- Python 3.12+ com PyGObject, GTK 3 e os dados de introspecção do XApp (`python3-gobject`, `gtk3` e `xapps` no Fedora).
+- Python 3.12+ com PyGObject, GTK 3 e os dados de introspecção do XApp (`python3-gi`, `gir1.2-gtk-3.0` e `gir1.2-xapp-1.0` no Linux Mint; `python3-gobject`, `gtk3` e `xapps` no Fedora).
 - `gjs`, GNU gettext e Node.js (ESLint).
 - [ruff](https://docs.astral.sh/ruff/) (sem ele, o Makefile usa `pipx run ruff`), ShellCheck e shfmt.
 - Opcional: `desktop-file-utils` e `appstream`, usados pelo `make validate` quando existem.
@@ -28,7 +28,7 @@ npm ci                  # ESLint, a única ferramenta Node.js
 make lint test validate
 ```
 
-Para testar no Cinnamon da VM, clone o repositório lá e rode `make install`, ou envie a árvore de trabalho com `SPICER82_VM=usuario@host tools/sync-vm.sh`.
+Para testar no seu próprio Cinnamon, rode `make install`. Para uma VM, clone o repositório lá e rode `make install`, ou envie a árvore de trabalho com `SPICER82_VM=usuario@host tools/sync-vm.sh`.
 
 ## Alvos do make
 
@@ -50,6 +50,6 @@ Rode `make help`. A tabela completa está no [CONTRIBUTING.md](../../CONTRIBUTIN
 
 ## Versões e tags
 
-- **Produto:** cada lançamento do conjunto recebe a tag `vX.Y.Z`. Os pacotes RPM e COPR saem dessas tags.
+- **Produto:** cada lançamento do conjunto recebe a tag `vX.Y.Z`. Os pacotes `.deb` e `.rpm` saem dessas tags e são servidos por um repositório apt/dnf assinado, no GitHub Pages. A primeira é a `v1.0.0`; os marcos 0.1 a 0.7 são internos e não são publicados.
 - **Componente:** quando um applet ou extensão sai sozinho no Cinnamon Spices, recebe também uma tag com o ID: `<id>-vX.Y.Z`, por exemplo `spicer82-menu-v1.0.0`.
 - As versões seguem o [SemVer](https://semver.org/lang/pt-BR/). A versão de um spice é o campo `version` do `metadata.json`.

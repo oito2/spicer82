@@ -14,8 +14,11 @@ die() {
 }
 
 # Prints "applets" or "extensions" for a spice UUID found under spices/.
+# Call it in an assignment of its own: inside another command, its failure is lost.
 spice_kind() {
   local uuid="$1" kind
+  # The UUID becomes part of paths that the scripts delete, so no slashes.
+  [[ "$uuid" =~ ^[A-Za-z0-9._-]+@[A-Za-z0-9._-]+$ ]] || die "invalid spice UUID: $uuid"
   for kind in applets extensions; do
     if [[ -d "$ROOT/spices/$kind/$uuid" ]]; then
       echo "$kind"
@@ -27,6 +30,9 @@ spice_kind() {
 
 # Directory installed by Cinnamon for the spice (the Spices "files/<uuid>" folder).
 spice_src() {
-  local uuid="$1"
-  echo "$ROOT/spices/$(spice_kind "$uuid")/$uuid/files/$uuid"
+  local uuid="$1" kind src
+  kind="$(spice_kind "$uuid")" || exit 1
+  src="$ROOT/spices/$kind/$uuid/files/$uuid"
+  [[ -d "$src" ]] || die "missing $src"
+  echo "$src"
 }

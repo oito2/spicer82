@@ -1,4 +1,4 @@
-"""Backup section. Placeholder until stage 13."""
+"""Backup section. Placeholder until phase 1."""
 
 import gettext
 

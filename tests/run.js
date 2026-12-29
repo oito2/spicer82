@@ -117,7 +117,6 @@ for (const file of findTests(GLib.build_filenamev([ROOT, 'tests']))) {
     const [, bytes] = GLib.file_get_contents(file);
     const source = new TextDecoder().decode(bytes);
     print(`# ${file.slice(ROOT.length + 1)}`);
-    // eslint-disable-next-line no-new-func
     new Function('describe', 'it', 'assert', source)(describe, it, assert);
 }
 

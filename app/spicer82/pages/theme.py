@@ -1,4 +1,4 @@
-"""Theme section. Placeholder until stage 13."""
+"""Theme section. Placeholder until phase 1."""
 
 import gettext
 

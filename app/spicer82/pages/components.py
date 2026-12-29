@@ -1,4 +1,4 @@
-"""Components section. Placeholder until stage 13."""
+"""Components section. Placeholder until phase 1."""
 
 import gettext
 
