@@ -1,4 +1,4 @@
-"""Modes section. Placeholder until stage 8."""
+"""Modes section. Placeholder until phase 1."""
 
 import gettext
 

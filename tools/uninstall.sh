@@ -6,7 +6,8 @@ source "$(dirname "$0")/common.sh"
 
 if [[ $# -gt 0 && -n "$1" ]]; then
   uuid="$1"
-  rm -rf "$HOME/.local/share/cinnamon/$(spice_kind "$uuid")/$uuid"
+  kind="$(spice_kind "$uuid")"
+  rm -rf "$HOME/.local/share/cinnamon/$kind/$uuid"
   find "$HOME/.local/share/locale" -name "$uuid.mo" -delete 2>/dev/null || true
   echo "removed $uuid"
 else

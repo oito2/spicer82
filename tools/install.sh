@@ -5,10 +5,10 @@ set -euo pipefail
 source "$(dirname "$0")/common.sh"
 
 install_spice() {
-  local uuid="$1" src dest
+  local uuid="$1" kind src dest
+  kind="$(spice_kind "$uuid")"
   src="$(spice_src "$uuid")"
-  [[ -d "$src" ]] || die "missing $src"
-  dest="$HOME/.local/share/cinnamon/$(spice_kind "$uuid")/$uuid"
+  dest="$HOME/.local/share/cinnamon/$kind/$uuid"
   rm -rf "$dest"
   mkdir -p "$(dirname "$dest")"
   cp -r "$src" "$dest"

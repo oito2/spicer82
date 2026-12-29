@@ -16,7 +16,8 @@ if [[ "$1" == theme ]]; then
   exit 0
 fi
 
-case "$(spice_kind "$1")" in
+kind="$(spice_kind "$1")"
+case "$kind" in
   applets) type=APPLET ;;
   extensions) type=EXTENSION ;;
 esac

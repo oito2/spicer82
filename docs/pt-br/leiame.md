@@ -4,7 +4,7 @@
 
 🌐 **Idioma:** [English](../../README.md) · Português
 
-> **Status:** início do desenvolvimento. Nada aqui está pronto para uso; o primeiro lançamento (0.1) é previsto para o Fedora 45 Cinnamon.
+> **Status:** início do desenvolvimento. Nada aqui está pronto para uso; o primeiro lançamento público é a versão 1.0, com todos os componentes abaixo, para Fedora e Linux Mint.
 
 ## Visão geral
 
@@ -17,21 +17,23 @@ O **Spicer82 Appearance** troca a área de trabalho entre modos prontos:
 | **Clássico** | Painel colado na parte de baixo da tela. |
 | **Moderno** | Painel inferior flutuante, que cola quando uma janela é maximizada. |
 | **Elegante** | Barra superior e dock. |
-| **Lateral** | Painel vertical à esquerda. |
+| **Lateral** | Barra superior e painel vertical à esquerda. |
 
 O app também guarda um backup da área de trabalho atual e restaura a original.
 
 ## Componentes
 
-| Componente | Tipo | ID | Previsto para |
+| Componente | Tipo | ID | Marco |
 |---|---|---|---|
 | Spicer82 Appearance | App (Python, GTK 3, XApp) | `com.oito2.Spicer82.Appearance` | 0.1 |
-| Spicer82 Theme | Tema Cinnamon e GTK, claro e escuro | `Spicer82` | 0.1 |
-| Spicer82 Menu | Applet com 6 tipos de menu | `spicer82-menu@oito2` | 0.1 |
-| Spicer82 Panels | Extensão que muda o estilo dos painéis nativos quando há janela maximizada | `spicer82-panels@oito2` | 0.1 |
-| Spicer82 Dock | Extensão, uma dock flutuante | `spicer82-dock@oito2` | 0.1 |
-| Spicer82 Workspaces | Visão geral das áreas de trabalho | `spicer82-workspaces@oito2` | 0.2 |
-| Spicer82 Sidebar | Painel lateral com ajustes rápidos, mídia e notificações | `spicer82-sidebar@oito2` | 0.2 |
+| Spicer82 Theme | Tema Cinnamon e GTK 3, claro e escuro | `Spicer82` | 0.2 |
+| Spicer82 Panels | Extensão que muda o estilo dos painéis nativos quando há janela maximizada | `spicer82-panels@oito2` | 0.3 |
+| Spicer82 Menu | Applet com 6 tipos de menu | `spicer82-menu@oito2` | 0.4 |
+| Spicer82 Dock | Extensão, uma dock flutuante | `spicer82-dock@oito2` | 0.5 |
+| Spicer82 Workspaces | Extensão, uma visão geral das áreas de trabalho, com um applet indicador | `spicer82-workspaces@oito2`, `spicer82-workspaces-indicator@oito2` | 0.6 |
+| Spicer82 Sidebar | Extensão, um painel lateral com ajustes rápidos, mídia, calendário e notificações, com um applet de botão | `spicer82-sidebar@oito2`, `spicer82-sidebar-button@oito2` | 0.7 |
+
+Os marcos 0.1 a 0.7 são internos e não são publicados.
 
 Cada applet e extensão continua publicável sozinho no [Cinnamon Spices](https://cinnamon-spices.linuxmint.com).
 
